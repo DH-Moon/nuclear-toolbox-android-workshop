@@ -1,5 +1,7 @@
 # Nuclear Toolbox — Android App Development Workshop
 
+<img width="920" height="641" alt="app_cap" src="https://github.com/user-attachments/assets/dc87e03c-c10d-4d8e-8e67-9a0ace672380" />
+
 In this workshop, you will **set up a Flutter development environment, run an Android app on your phone, and make simple changes to its code**.
 
 You can use a **MacBook or Windows laptop**. You will also need an **Android phone and a USB data cable**.
